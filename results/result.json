@@ -1,0 +1,17 @@
+{
+ "name": "vlm_tinyllava",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.435,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.048,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-23 13:26",
+ "notes": "TinyLLaVA Phi-2 SigLIP 3.1B (Zhou et al. 2024); weights tinyllava/TinyLLaVA-Phi-2-SigLIP-3.1B; shape 0.670, relation 0.200; parsable replies 200/200; seed 777"
+}
